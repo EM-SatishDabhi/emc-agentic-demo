@@ -89,7 +89,7 @@ jobs:
 
       # ─── Lighthouse perf budget ───────────────────────────
       - name: Lighthouse CI
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             http://localhost:5173/
